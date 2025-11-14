@@ -1,0 +1,25 @@
+.content {
+  text-align: center;
+  padding: 1rem 0;
+  background-color: aqua;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem 0;
+  background-color: aqua;
+}
+
+table {
+  margin-top: 15px;
+  border-collapse: Collapse;
+  width: 70%;
+  margin-left: 15%;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #aaa;
+}
